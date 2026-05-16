@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# Playwright reports and results
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# environment variables
+.env
+
+# saved browser state
+auth/storageState.json
